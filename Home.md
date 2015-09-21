@@ -1,9 +1,38 @@
-Welcome to the HMS2015 wiki!
+######## search function #########
+
+Currently the search function is a 'custom-command' in the Django project.
+
+It executed here :  /neuro/users/yann.mallegol/Documents/internship/Mysql_test/python_test/mysite
+
+by this commamd : `manage.py search`
+
+and it is located here : /neuro/users/yann.mallegol/Documents/internship/Mysql_test/python_test/mysite/polls/management/commands
 
 
-First test with qry = get_query(' DIFFUSION  888 021Y ', ['SeriesDescription','SeriesInstanceUID']):
+More complex queries are possible for example by using : "fe.query" (line 72 in search.py), we can see all queries executed by the ORM with the print() function but i do not know how to see the result of these queries.
 
-`[yann.mallegol@havana:x86_64-Linux]...hon_test/mysite(master@6370-)$>manage.py search
+# Limit of the search function:
 
-(AND: (OR: ('SeriesDescription__icontains', 'DIFFUSION'), ('SeriesInstanceUID__icontains', 'DIFFUSION')), (OR: ('SeriesDescription__icontains', '888'), ('SeriesInstanceUID__icontains', '888')), (OR: ('SeriesDescription__icontains', '021Y'), ('SeriesInstanceUID__icontains', '021Y')))
-SELECT `polls_series`.`id`, `polls_series`.`SeriesNumber`, `polls_series`.`SeriesInstanceUID`, `polls_series`.`ProtocolName`, `polls_series`.`Modality`, `polls_series`.`SeriesDescription`, `polls_series`.`SeriesTime`, `polls_series`.`ContrastAgent`, `polls_series`.`ScanningSequence`, `polls_series`.`BodyPartExaminated`, `polls_series`.`AcquisitionNumber`, `polls_series`.`study_id` FROM `polls_series` WHERE ((`polls_series`.`SeriesDescription` LIKE %DIFFUSION% OR `polls_series`.`SeriesInstanceUID` LIKE %DIFFUSION%) AND (`polls_series`.`SeriesDescription` LIKE %888% OR `polls_series`.`SeriesInstanceUID` LIKE %888%) AND (`polls_series`.`SeriesDescription` LIKE %021Y% OR `polls_series`.`SeriesInstanceUID` LIKE %021Y%))`
+
+It would be more interesting to search in all models not just in Patient model (line 67 in search.py) but it impossible to add attributes which are not in the same table, example : 
+
+`qry = get_query(' 007M  114326  M', ['PatientID','PatientName','PatientSex','PatientAge', 'PatientBirthDate', 'PatientBirthTime','StudyDescription','StationName',
+        'ManufacturerModelName','StudyInstanceUID','Pathology','StudyDate','StudyTime','AccessionNumber','InstitutionName','ReferringPhysicianName','PerformingPhysicianName',
+        'ModalitiesInStudy', 'MagneticFieldStrength'
+
+        ])`
+
+
+This command is wrong because of it's a mix between two tables, Patient en Study
+
+
+
+
+
+
+
+
+
+
+
+
