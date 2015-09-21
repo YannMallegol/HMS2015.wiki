@@ -4,7 +4,7 @@ Currently the search function is a 'custom-command' in the Django project.
 
 It executed here :  /neuro/users/yann.mallegol/Documents/internship/Mysql_test/python_test/mysite
 
-by this commamd : `manage.py search`
+by this commamd : `manage.py search` ( before it needs to download all the project in the repository 'MySQL_test': https://github.com/YannMallegol/HMS2015/tree/master/internship)
 
 and it is located here : /neuro/users/yann.mallegol/Documents/internship/Mysql_test/python_test/mysite/polls/management/commands
 
