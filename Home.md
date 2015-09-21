@@ -1,4 +1,4 @@
-  # search function 
+# ### search function 
 
 Currently the search function is a 'custom-command' in the Django project.
 
@@ -14,16 +14,9 @@ More complex queries are possible for example by using : "fe.query" (line 72 in 
 ###  Limit of the search function:
 
 
-It would be more interesting to search in all models not just in Patient model (line 67 in search.py) but it impossible to add attributes which are not in the same table, example : 
-
-`qry = get_query(' 007M  114326  M', ['PatientID','PatientName','PatientSex','PatientAge', 'PatientBirthDate', 'PatientBirthTime','StudyDescription','StationName',
-        'ManufacturerModelName','StudyInstanceUID','Pathology','StudyDate','StudyTime','AccessionNumber','InstitutionName','ReferringPhysicianName','PerformingPhysicianName',
-        'ModalitiesInStudy', 'MagneticFieldStrength'
-
-        ])`
+It would be more interesting to search in all models not just in Patient model (line 67 in search.py) but it impossible to add attributes which are not in the same table.
 
 
-This command is wrong because of it's a mix between two tables, Patient en Study
 
 
 
