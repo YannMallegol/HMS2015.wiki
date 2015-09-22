@@ -10,7 +10,7 @@ and it is located here : /neuro/users/yann.mallegol/Documents/internship/Mysql_t
 
 example of research : 
 
-'qry1 = get_query(' 007M    M', ['PatientID','PatientName','PatientSex','PatientAge', 'PatientBirthDate', 'PatientBirthTime'])'
+`qry1 = get_query(' 007M    M', ['PatientID','PatientName','PatientSex','PatientAge', 'PatientBirthDate', 'PatientBirthTime'])`
 
 result: `[<Patient: 4414712>, <Patient: 4448220>]`
 
