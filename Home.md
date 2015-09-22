@@ -25,7 +25,7 @@ More complex queries are possible for example by using : 'fe.query' (line 72 in 
 
  If we search information about two different tables the result is null.
 
-Example: 
+Example: with 114326 a information about the series
 
 `qry1 = get_query(' 007M   114326 M', ['PatientID','PatientName','PatientSex','PatientAge', 'PatientBirthDate', 'PatientBirthTime'])`
 
