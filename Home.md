@@ -8,7 +8,9 @@ by this commamd : `manage.py search` ( before it needs to download all the proje
 
 and it is located here : /neuro/users/yann.mallegol/Documents/internship/Mysql_test/python_test/mysite/polls/management/commands
 
-example of research : 'qry1 = get_query(' 007M    M', ['PatientID','PatientName','PatientSex','PatientAge', 'PatientBirthDate', 'PatientBirthTime'])'
+example of research : 
+
+'qry1 = get_query(' 007M    M', ['PatientID','PatientName','PatientSex','PatientAge', 'PatientBirthDate', 'PatientBirthTime'])'
 
 result: `[<Patient: 4414712>, <Patient: 4448220>]`
 
