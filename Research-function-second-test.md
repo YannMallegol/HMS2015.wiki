@@ -19,9 +19,9 @@ The script is going to search keywords ( attributes of classes) for example in t
 
 After find keywords the script split the query according to the number of keywords. With the first example the query is divided into two queries:
 
-first query: PatientSex M
+`first query: PatientSex M`
 
-Second query: SeriesDescription DIFFUSION
+`Second query: SeriesDescription DIFFUSION`
 
  After what query is executed separately. The script is going to return two results, one for the first query and another for the second query. 
 
