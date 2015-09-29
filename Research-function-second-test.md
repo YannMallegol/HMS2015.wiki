@@ -1,9 +1,8 @@
 # second test of the search function
 
-This test doesn’t work but it could be a useful.
+This test doesn’t work but it could be useful.
 
-
-
+It uses the function list() to analyse the query.
 
 
 
@@ -22,3 +21,4 @@ first query: PatientSex M
 Second query: SeriesDescription DIFFUSION
 
 After what query is executed separately.
+
