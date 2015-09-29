@@ -20,22 +20,23 @@ The script is going to search keywords ( attributes of classes) for example in t
 After find keywords the script split the query according to the number of keywords. With the first example the query is divided into two queries:
 
 first query: PatientSex M
+
 Second query: SeriesDescription DIFFUSION
 
-### After what query is executed separately. The script is going to return two results, one for the first query and another for the second query. 
+ After what query is executed separately. The script is going to return two results, one for the first query and another for the second query. 
 
 It is possible to add more information for example:
 
 `PatientSex M 007Y anonymized SeriesDescription DIFFUSION `
 
 first query: PatientSex M 007Y
+
 Second query: SeriesDescription DIFFUSION
 
 
 
-
-Indeed, even if the attributes doesn't correspond to the information for example 'Patientsex' and '007Y' it is not important because of the keyword is just used to find the table. 
-After what the script try to find a patient who has these two informations ('M' and'Patientsex') .
+Indeed, even if the attributes doesn't correspond to the information for example 'PatientSex' and '007Y' it is not important because of the keyword is just used to find the table ( for this example it is the patient table and the series table)
+After what the script try to find a patient who has these two informations:'M' and 'Patientsex' into the patient table.
 
 
 
