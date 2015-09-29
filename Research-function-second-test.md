@@ -1,6 +1,8 @@
-# second test of the search function
+# second test of the search function 
 
-This test doesn’t work but it could be useful.
+(link to the file https://github.com/YannMallegol/HMS2015/blob/master/internship/Mysql_test/python_test/mysite/polls/management/commands/search.py)
+
+### This test doesn’t work but it could be useful.
 
 It uses the function list() to analyse the query.
 
@@ -20,5 +22,22 @@ After find keywords the script split the query according to the number of keywor
 first query: PatientSex M
 Second query: SeriesDescription DIFFUSION
 
-After what query is executed separately.
+### After what query is executed separately. The script is going to return two results, one for the first query and another for the second query. 
+
+It is possible to add more information for example:
+
+`PatientSex M 007Y anonymized SeriesDescription DIFFUSION `
+
+first query: PatientSex M 007Y
+Second query: SeriesDescription DIFFUSION
+
+
+
+
+Indeed, even if the attributes doesn't correspond to the information for example 'Patientsex' and '007Y' it is not important because of the keyword is just used to find the table. 
+After what the script try to find a patient who has these two informations ('M' and'Patientsex') .
+
+
+
+
 
