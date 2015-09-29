@@ -12,7 +12,7 @@ Protocol is ProtcolName in the table and Sex is patientSex.
 After the function has detected keywords, it needed to make a link between each information, if information is linked.
 
 
-In the future, it could be more convenient to write the research function without using a custom-command.
+# Suggestions for the future function:
 
 
 
