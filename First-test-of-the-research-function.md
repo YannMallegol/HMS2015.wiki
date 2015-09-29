@@ -1,4 +1,4 @@
-#  search function 
+#  research function 
 
 Currently the search function is a 'custom-command' in the Django project.
 
