@@ -19,5 +19,5 @@ It could be interesting to make a test with Haystack:
 
 http://django-haystack.readthedocs.org/en/v2.4.0/
 
-It is a modular search for Django. 
+It is a modular search for Django. It seems to be easily to set up and to use it.
 
