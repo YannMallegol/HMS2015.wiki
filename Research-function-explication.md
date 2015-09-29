@@ -7,6 +7,7 @@ Moreover, if the user doesn’t used exactly the same syntax of attributes conta
 
 `Protocol:”MPRAGE +DIFFUSION” +Sex:M +Meta:”Neurologically Normal”`
 
+
 Protocol is ProtcolName in the table and Sex is patientSex. 
 
 After the function has detected keywords, it needed to make a link between each information, if information is linked.
