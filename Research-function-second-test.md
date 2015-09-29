@@ -38,7 +38,7 @@ It is possible to add more information for example:
 Indeed, even if the attributes doesn't correspond to the information for example 'PatientSex' and '007Y' it is not important because of the keyword is just used to find the table ( for this example it is the patient table and the series table)
 After what the script try to find a patient who has these two informations:'M' and 'Patientsex' into the patient table and all series that contain 'DIFFUSION'.
 
-### the biggest problem with this script is that it doesn't make the link between information containing in different tables like Patient table and Series table.  
+### The biggest problem with this script is that it doesn't make the link between information containing in different tables for example Patient table and Series table.  
 
 
 
