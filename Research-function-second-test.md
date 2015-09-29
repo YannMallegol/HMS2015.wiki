@@ -29,9 +29,9 @@ It is possible to add more information for example:
 
 `PatientSex M 007Y anonymized SeriesDescription DIFFUSION `
 
-first query: PatientSex M 007Y
+`first query: PatientSex M 007Y`
 
-Second query: SeriesDescription DIFFUSION
+`Second query: SeriesDescription DIFFUSION`
 
 
 
