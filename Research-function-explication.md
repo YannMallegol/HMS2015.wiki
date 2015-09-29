@@ -11,8 +11,7 @@ Protocol is ProtcolName in the table and Sex is patientSex.
 
 After the function has detected keywords, it needed to make a link between each information, if information is linked.
 
-
-# Suggestions for the future function:
+### Suggestion for the future function:
 
 
 
