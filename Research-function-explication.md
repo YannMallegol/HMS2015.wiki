@@ -21,3 +21,18 @@ http://django-haystack.readthedocs.org/en/v2.4.0/
 
 It is a modular search for Django. It seems to be easily to set up and to use it.
 
+
+
+Websites that speak about the research function for Django:
+
+http://julienphalip.com/post/2825034077/adding-search-to-a-django-site-in-a-snap
+
+https://docs.djangoproject.com/en/1.8/ref/models/querysets/#django.db.models.Q
+
+http://www.mabcs.com/category?category=python
+
+
+
+
+
+
